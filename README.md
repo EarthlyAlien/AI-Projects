@@ -8,7 +8,7 @@ Guardrails enforce one request. Evals measure the system. Either alone is a stor
 
 - **Article (repo):** [guardrails/ARTICLE.md](guardrails/ARTICLE.md)
 - **Substack paste file:** [guardrails/SUBSTACK.md](guardrails/SUBSTACK.md) — copy from PASTE START, upload images where marked
-- **Images:** [guardrails/article/](guardrails/article/) — cover plus six 16:9 AI editorial panels
+- **Images:** [guardrails/article/](guardrails/article/) — cover plus eight 16:9 AI editorial panels
 - **Image recipe:** [guardrails/IMAGE_PROMPTS.md](guardrails/IMAGE_PROMPTS.md)
 
 | Image | Beat |
@@ -20,6 +20,8 @@ Guardrails enforce one request. Evals measure the system. Either alone is a stor
 | `04-policy-aligned.jpg` | Invented refund versus frozen checklist |
 | `05-false-comfort-aligned.jpg` | 99.9% rails passed vs 61% quality |
 | `06-both-aligned.jpg` | Fence plus smoke detector |
+| `07-lethal-trifecta-aligned.jpg` | Private data + untrusted content + external send |
+| `08-threat-loop-aligned.jpg` | Threat model → guardrails → evals → red team → traces |
 
 ## License
 

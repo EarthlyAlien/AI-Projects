@@ -38,3 +38,5 @@ Scenes for `guardrails/article/`:
 5. Policy — invented 90-day refund vs frozen checklist / eval failed
 6. False comfort — 99.9% rails passed vs 61% quality
 7. Both — locked door + smoke detector + checklist
+8. Lethal trifecta — three circles: private data / untrusted content / external send, remove one leg
+9. Threat loop — threat model → guardrails → adversarial evals → red team → production traces
