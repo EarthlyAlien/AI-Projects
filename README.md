@@ -2,28 +2,28 @@
 
 Substack-ready articles on AI product reliability and security.
 
-## Who Let the Chatbot Price the Car?
+## A Lock Is Not a Smoke Detector
 
-*Why AI security and reliability need both guardrails and evals*
+*Why guardrails or evals alone won't give you AI security and reliability*
 
-A chatbot agreed to sell a Tahoe for a dollar. What would stop it from making that promise again without turning away someone who just wants the sticker price? The article follows that question from the showroom to an airline fare dispute and back to the permissions a sales assistant actually needs.
+Guardrails sit on the live request path to stop bad replies and unauthorized tool calls in real time. Evals grade behavior across test suites and sampled production traces so you catch silent drift, bypassed filters, and over-blocking. Once agents get tools and private data, threat modeling anchors both controls. This essay walks through real-world incidents and security disclosures — from the $1 Chevy Tahoe and Air Canada's bereavement fare ruling to EchoLeak, Gemini calendar injections, GitHub MCP, and ServiceNow's Email Response agent — to show why half the stack fails on its own.
 
 - **Article (repo):** [guardrails/ARTICLE.md](guardrails/ARTICLE.md)
-- **Substack paste file:** [guardrails/SUBSTACK.md](guardrails/SUBSTACK.md) — copy the title, subtitle and body into their respective fields; upload images where marked
+- **Substack paste file:** [guardrails/SUBSTACK.md](guardrails/SUBSTACK.md) — copy the title, subtitle, and body into their respective fields; upload images where marked
 - **Images:** [guardrails/article/](guardrails/article/) — cover plus eight 16:9 AI editorial panels
 - **Image recipe:** [guardrails/IMAGE_PROMPTS.md](guardrails/IMAGE_PROMPTS.md)
 
 | Image | Beat |
 |-------|------|
-| `00-cover-guardrails-evals.jpg` | Headline, navy SUV and a $1 speech bubble |
-| `01-hero-aligned.jpg` | No alarm versus no lock |
-| `03-tahoe-aligned.jpg` | One-dollar offer versus blocked price claim |
-| `05-false-comfort-aligned.jpg` | Illustrative pass-through and quality scores |
-| `04-policy-aligned.jpg` | Invented refund versus frozen checklist |
-| `02-two-paths-aligned.jpg` | One live guardrail and an asynchronous eval |
-| `07-lethal-trifecta-aligned.jpg` | Private data + untrusted content + external send |
-| `08-threat-loop-aligned.jpg` | Threat model → guardrails → evals → red team → traces |
-| `06-both-aligned.jpg` | Lock, alarm and checklist |
+| `00-cover-guardrails-evals.jpg` | Cover: `A Lock Is Not a Smoke Detector` (padlock ≠ smoke detector) |
+| `01-hero-aligned.jpg` | Guardrails only (locked door, no alarm) vs Evals only (open door, neat report) |
+| `02-two-paths-aligned.jpg` | Live request path vs asynchronous eval path |
+| `03-tahoe-aligned.jpg` | Output policy checks: unchecked $1 deal vs blocked price claim |
+| `05-false-comfort-aligned.jpg` | Illustrative false comfort: 99.9% rails passed vs 61% quality score |
+| `04-policy-aligned.jpg` | Invented 90-day refund window vs frozen real-policy checklist |
+| `07-lethal-trifecta-aligned.jpg` | The lethal trifecta Venn diagram (private data, untrusted content, external send) |
+| `08-threat-loop-aligned.jpg` | AI threat-model feedback loop |
+| `06-both-aligned.jpg` | Threat model + guardrails + continuous evals working together |
 
 ## License
 
