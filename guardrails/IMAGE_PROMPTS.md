@@ -1,42 +1,35 @@
-# AI image recipe (no Pillow)
+# AI image recipe: Who Let the Chatbot Price the Car?
 
-Beautiful editorial AI frames + layout discipline.
+Generate the cover and editorial panels with an image model. Use a 16:9 canvas, a cool gray background, ink navy shapes and a teal accent. Align labels and illustrations to a common grid, group each label with its object, and leave clear space around the focal point. No logos, watermarks or photorealistic detail.
 
-## Principles (must show in every prompt)
+## Cover
 
-1. **One job** — one claim per frame (Patrick Wings / Semrush)  
-2. **Grid** — imaginary 12-column; left margin clear; elements on shared vertical edges (OpenNews alignment)  
-3. **Proximity** — icon + label stacked as one unit; no floating orphans  
-4. **Macro whitespace** — calm empty band for the title (top or left third)  
-5. **Micro spacing** — even gaps between stacked items  
-6. **Limited palette** — soft cool gray, deep navy, one teal accent  
-7. **No fake dashboards / no logos / no photoreal clutter**  
-8. **Captions live in ARTICLE.md** — keep on-image words to ≤6 short labels if any  
+Save as `article/00-cover-guardrails-evals.jpg`. Use `article/03-tahoe-aligned.jpg` as a palette and silhouette reference, not as a layout template.
 
-## Master prefix (paste first)
-
-```
-Polished flat editorial illustration for a B2B tech blog, Stripe Docs / Linear blog quality,
-hard-edged vector shapes, soft cool-gray background, deep navy and teal accent only,
-strict 12-column grid alignment, all shapes flush-left on the same vertical edge,
-even vertical spacing, generous empty top band for a headline, no scattered objects,
-no photoreal people, no glow, no gradients, no watermarks, no logos, 16:9
+```text
+Flat editorial illustration. On the left half, set this exact navy headline on
+three left-aligned lines in large, sturdy sans serif:
+Who Let the
+Chatbot Price
+the Car?
+On the right, a single navy SUV in profile under a teal speech bubble reading
+$1 in white. Balance the headline and car with comfortable breathing space.
+Keep the subject and type clear of the edges. No other words or graphics.
 ```
 
-Then one concrete scene sentence.
+The bubble is the bot’s offer, not a price sticker or a completed sale. The subtitle lives in the article, not on the cover.
 
-Rebuild artifacts with new filenames (`*-aligned.jpg`) so caches do not show stale frames.
+## Panels in publication order
 
-## This series
+Give each frame one job. Captions are in [`ARTICLE.md`](ARTICLE.md). The comparisons illustrate possible designs; they don’t reconstruct companies’ internal systems.
 
-Scenes for `guardrails/article/`:
-
-1. Cover — three panels: Guardrail only / Eval only / And
-2. Hero — locked door with no alarm vs open door with a dashboard
-3. Two paths — input/model/output rails vs async eval sampler
-4. Tahoe — `$1 deal` vs blocked price claim
-5. Policy — invented 90-day refund vs frozen checklist / eval failed
-6. False comfort — 99.9% rails passed vs 61% quality
-7. Both — locked door + smoke detector + checklist
-8. Lethal trifecta — three circles: private data / untrusted content / external send, remove one leg
-9. Threat loop — threat model → guardrails → adversarial evals → red team → production traces
+| File in `article/` | Scene |
+|---|---|
+| `01-hero-aligned.jpg` | Closed door without an alarm; open door beside a dashboard. |
+| `03-tahoe-aligned.jpg` | Same dollar offer side by side, with a price check on the right. |
+| `05-false-comfort-aligned.jpg` | Two illustrative metrics, “99.9% rails passed” and “61% quality score.” Not measured results. |
+| `04-policy-aligned.jpg` | The 90-day advice beside a checklist flagging the contradiction with the bereavement policy. |
+| `02-two-paths-aligned.jpg` | One example of an input/output guardrail on a request and a separate async eval on sampled conversations. |
+| `07-lethal-trifecta-aligned.jpg` | Three capabilities: private data, untrusted content, external send. |
+| `08-threat-loop-aligned.jpg` | Threat model, controls, adversarial evals, red team, and production traces in a feedback loop. |
+| `06-both-aligned.jpg` | One door with a lock, an alarm, and a checklist. |
