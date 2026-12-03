@@ -1,8 +1,8 @@
 # PASTE START — title, subtitle, then post body
 
-A Lock Is Not a Smoke Detector
+Taming the Stochastic Parrot
 
-Why guardrails or evals alone won't give you AI security and reliability
+Why You Need Threat Models, Evals, and Guardrails
 
 [UPLOAD COVER: guardrails/article/00-cover-guardrails-evals.jpg]
 

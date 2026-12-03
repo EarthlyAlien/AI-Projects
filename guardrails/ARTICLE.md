@@ -1,8 +1,8 @@
-# A Lock Is Not a Smoke Detector
+# Taming the Stochastic Parrot
 
-*Why guardrails or evals alone won't give you AI security and reliability*
+*Why You Need Threat Models, Evals, and Guardrails*
 
-![A Lock Is Not a Smoke Detector: navy padlock beside a teal smoke detector](article/00-cover-guardrails-evals.jpg)
+![Taming the Stochastic Parrot: navy padlock beside a teal smoke detector](article/00-cover-guardrails-evals.jpg)
 
 Every time a company chatbot embarrasses its owner in public, two different people walk into Monday's postmortem with two different fixes. One wants a tighter guardrail so the bot can never say that again. The other wants a proper eval suite so the team stops discovering failures from viral screenshots. Both of them are pointing at something real, and if leadership only funds one of them, the team will just move the failure to a different part of the calendar.
 

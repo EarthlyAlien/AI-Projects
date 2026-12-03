@@ -1,4 +1,4 @@
-# AI image recipe: A Lock Is Not a Smoke Detector
+# AI image recipe: Taming the Stochastic Parrot
 
 Generate the cover and editorial panels with an image model (`GenerateImage`). Use a 16:9 canvas (`1280x720`), a soft cool-gray background (`#F3F4F8`), deep ink navy (`#0D2446`) primary shapes, and a single deep teal (`#0D7A85`) accent (with restrained coral-red reserved only for explicit contradiction or hazard icons). Align labels and illustrations to a strict grid, leave generous whitespace around focal points, and keep text minimal with zero typos. No logos, watermarks, or photorealistic detail.
 
@@ -11,8 +11,11 @@ Flat Stripe Docs and Linear blog editorial illustration on a solid soft cool-gra
 background (#F3F4F8), generous whitespace, no borders, no logos, no watermarks.
 On the left half, set this exact deep ink navy (#0D2446) headline in bold sturdy
 geometric sans-serif across two left-aligned lines:
-A Lock Is Not
-a Smoke Detector
+Taming the
+Stochastic Parrot
+Under the headline, set this exact smaller subtitle across two left-aligned lines:
+Why You Need Threat Models,
+Evals, and Guardrails
 On the right half, vertically centered with the headline, place two clean
 minimalist flat vector icons side by side with generous breathing room: on the
 left a sturdy deep ink navy closed padlock with a crisp silver-gray shackle, in
@@ -22,7 +25,7 @@ alert waves radiating above it. Keep every element sharp, grid-aligned,
 uncluttered, and well clear of the canvas edges. No other text anywhere.
 ```
 
-The subtitle lives in the article header, not on the cover.
+The cover shows that exact title and subtitle. The article header repeats them.
 
 ## Panels in publication order
 
