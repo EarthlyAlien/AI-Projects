@@ -27,7 +27,7 @@ Guardrails sit on the live request path to stop bad replies and unauthorized too
 
 ## The Easy Cases Were the Break
 
-*AI is taking the simple work off clinicians' plates and writing more of the chart they decide from. Both changes land in the same shift.*
+*Tools are removing the simple cases from a clinician's day and writing more of the medical record. Both things happen in the same shift.*
 
 Rule-out tools and scribes take the routine cases. The hard ones stay, and more of the chart those decisions sit on is machine-written. The chest X-ray counts in the essay are made up and labeled as such.
 
