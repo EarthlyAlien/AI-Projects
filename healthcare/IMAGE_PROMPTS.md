@@ -1,4 +1,4 @@
-# Image prompts: The Easy Cases Were the Break
+# Image prompts: The Irony of Clinical Automation
 
 Tool: `GenerateImage`, aspect ratio 16:9. Shipped files are in `healthcare/article/`.
 
@@ -14,15 +14,23 @@ Warm paper, not the cool gray of the guardrails panels, so this essay reads as i
 
 Image models miscount grids. Ask for a ratio and a shape, and say in the caption that the cards are illustrative.
 
-## 00 Cover: `00-cover-easy-cases.jpg`
+## 00 Cover: `00-cover-clinical-irony.jpg`
 
 A thin folder of hard cases in front of a tall stack of machine-written pages.
 
 ```text
-SCENE: A quiet end-of-shift clinician's desk seen from slightly above in simple flat shapes. In front, one thin navy folder with a single coral paper clip, representing a few hard cases. Behind it, a tall leaning stack of identical teal-tinted paper summaries that keeps going up toward the top edge, representing AI-written pages. A small desk lamp and a coffee cup in navy line art for warmth. Large empty paper space on the left half. On the left, set this exact headline in deep navy bold geometric sans-serif across three left-aligned lines: The Easy / Cases Were / the Break . No other text.
+SCENE: A quiet end-of-shift clinician's desk seen from slightly above in simple flat shapes. In front, one thin navy folder with a single coral paper clip, representing a few hard cases. Behind it, a tall leaning stack of identical teal-tinted paper summaries that keeps going up toward the top edge, representing AI-written pages. A small desk lamp and a coffee cup in navy line art for warmth. Large empty paper space on the left half. On the left, set this exact headline in deep navy bold geometric sans-serif across three left-aligned lines: The Irony / of Clinical / Automation . No other text.
 ```
 
-## 01 Base-rate shift: `01-the-pile-aligned.jpg`
+## 01 Companion plates: `01-puts-back-aligned.jpg`
+
+Joseph's missing slide: work taken off versus work put back.
+
+```text
+SCENE: Two simple round plates side by side on warm paper, separated by a slim teal arrow pointing left to right. LEFT plate: nearly empty, drawn in teal outline, with three faint ghost icons fading off the plate (a normal film card, a typing keyboard mark, a routine checklist), labeled above in navy bold sans-serif with this exact text: taken off . RIGHT plate: overloaded, drawn in navy outline, holding a thin coral-clipped hard-case folder, a tall teal draft document with a review checkmark, and a cluster of small alert badges, labeled above in navy bold sans-serif with this exact text: put back . Generous whitespace, balanced composition, no other text.
+```
+
+## 02 Base-rate shift: `02-the-pile-aligned.jpg`
 
 The 1,000-to-400 example. Same real findings, a larger share, leftover normals drawn as borderline.
 
@@ -32,7 +40,7 @@ SCENE: Two panels side by side separated by a slim teal arrow pointing from left
 
 The caption in the article says the cards are illustrative and not to scale. Do not add a generated caption that claims a card equals a fixed number of studies.
 
-## 02 Synthetic chart loop: `02-chart-layers-aligned.jpg`
+## 03 Synthetic chart loop: `03-chart-layers-aligned.jpg`
 
 Each layer is a machine summary of the one above. The hedge "possible" rides through every layer. The last layer feeds the next model's training data.
 

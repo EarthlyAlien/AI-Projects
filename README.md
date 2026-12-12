@@ -25,22 +25,23 @@ Guardrails sit on the live request path to stop bad replies and unauthorized too
 | `08-threat-loop-aligned.jpg` | AI threat-model feedback loop |
 | `06-both-aligned.jpg` | Threat model + guardrails + continuous evals working together |
 
-## The Easy Cases Were the Break
+## The Irony of Clinical Automation
 
-*Tools are removing the simple cases from a clinician's day and writing more of the medical record. Both things happen in the same shift.*
+*Tools take the easy cases off a clinician's day and write more of the medical record. Both changes arrive in the same shift.*
 
-Rule-out tools and scribes take the routine cases. The hard ones stay, and more of the chart those decisions sit on is machine-written. The chest X-ray counts in the essay are made up and labeled as such.
+Rule-out tools and scribes take the routine cases. The hard ones stay, and more of the chart those decisions sit on is machine-written. Bainbridge's 1983 ironies of automation frame the pattern; the chest X-ray counts in the essay are made up and labeled as such.
 
 - **Article (repo):** [healthcare/ARTICLE.md](healthcare/ARTICLE.md)
 - **Substack paste file:** [healthcare/SUBSTACK.md](healthcare/SUBSTACK.md) — copy from PASTE START, upload images where marked
-- **Images:** [healthcare/article/](healthcare/article/) — cover plus two 16:9 panels
+- **Images:** [healthcare/article/](healthcare/article/) — cover plus three 16:9 panels
 - **Image recipe:** [healthcare/IMAGE_PROMPTS.md](healthcare/IMAGE_PROMPTS.md)
 
 | Image | Beat |
 |-------|------|
-| `00-cover-easy-cases.jpg` | Thin folder of hard cases, tall stack of machine-written pages |
-| `01-the-pile-aligned.jpg` | 1,000 studies to 400: same real findings, larger share |
-| `02-chart-layers-aligned.jpg` | A "possible" carried through summaries into training data |
+| `00-cover-clinical-irony.jpg` | Thin folder of hard cases, tall stack of machine-written pages |
+| `01-puts-back-aligned.jpg` | Work taken off versus work put back |
+| `02-the-pile-aligned.jpg` | 1,000 studies to 400: same real findings, larger share |
+| `03-chart-layers-aligned.jpg` | A "possible" carried through summaries into training data |
 
 ## License
 
