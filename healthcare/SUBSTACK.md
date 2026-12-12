@@ -7,103 +7,76 @@ AI is taking the simple work off clinicians' plates and writing more of the char
 [UPLOAD COVER: healthcare/article/00-cover-easy-cases.jpg]
 Use this as the Substack post cover / preview image.
 
-A hospitalist picks up a new patient at two in the afternoon. She is a composite, not a named person, but the day is a familiar one. An ambient scribe already drafted the morning notes. Overnight, a summary tool condensed a four-day admission into one paragraph. The inbox looks lighter. The patients still waiting are the ones who do not fit a pattern, and she meets each of them through writing she did not do.
+A hospitalist opens a patient she has not met, at two in the afternoon. She is not a specific person. The day is a common one. An ambient scribe drafted the morning notes while she was in the room. Overnight, a summary tool turned a four-day admission into one paragraph. Fewer notes are waiting to be written. The patients still on the list do not match a common pattern, and the chart she uses to catch up is writing she did not do.
 
-The earlier posts in this series were about catching a model when it says something wrong. This one is about two changes that are already in hospitals at the same time. One tool takes the routine work and hands the hard work back. Another writes more of the record those hard decisions sit on. Either change can be judged on its own. In the same shift, the hardest call of the day happens with less time between cases, on a chart that is longer and less clear about who said what.
+The other essays were about checking a model's answers. On a ward, a tool can also take the routine work, and the chart for what remains is increasingly written by software.
+
 
 What the tool hands back
 
-Craig Joseph, MD, published a short essay in September that opens with the slide he keeps not seeing:
-https://craigjosephmd.com/writing/what-your-ai-handed-back
+Craig Joseph, MD (https://craigjosephmd.com/writing/what-your-ai-handed-back), wrote this in September:
 
-"Every clinical AI deployment I have reviewed came with a slide about what the tool takes off the clinician's plate. I have never seen the companion slide: what it puts back on."
+> Every clinical AI deployment I have reviewed came with a slide about what the tool takes off the clinician's plate. I have never seen the companion slide: what it puts back on.
 
-In the cases he describes, the decision moved. It did not go away. The scribe turns writing a note into reviewing someone else's draft of it. A predictive alert turns "should I treat this patient?" into "which of these forty alerts deserves a response?" Imaging AI moves the radiologist from producing a read to ruling on a read that is already on the screen, with a confidence score attached.
+In the cases he describes, the clinician still decides. A scribe turns the note into a review of someone else's draft. In one of his examples, a predictive alert fires about forty times, and the task becomes choosing which alert deserves a response. Imaging AI puts a completed read on the screen, with a confidence score, and the radiologist rules on that read.
 
-The case that reaches the human is harder for reasons that add up. The model took the common ones, so what remains is rarer. The case was kept because it was ambiguous. And it arrives without the reasoning the clinician would have built by working the problem from the start.
+The case that reaches her has already been sorted. The model took the common ones, so what remains is rarer, and it was kept because it looked ambiguous. She also misses the run of ordinary cases she would have worked before she reached the hard one.
 
-Joseph cites a 2023 radiology experiment. I am using his summary of it, not the original paper. Radiologists assigned mammogram categories with help from a system presented as AI, and some of its suggestions were planted errors. When the suggestion was wrong, the most experienced readers fell from 82.3% correct to 45.5%. Two decades of practice still left them wrong more often than right on those planted cases.
+In 2023, Thomas Dratsch and colleagues asked 27 radiologists to assign BI-RADS categories on 50 mammograms, with a suggestion from a system presented as AI. On 12 of the mammograms that suggestion was wrong on purpose. Readers with an average of about 11 years of mammography experience were correct 82.3% of the time when the suggestion was right, and 45.5% of the time when it was wrong. There was no arm in which the same people read without a suggestion, so the study cannot say the display helped or hurt overall. It can say that those years of reading did not stop a wrong suggestion from pulling the category with it. The paper is Dratsch et al., Radiology (https://pubs.rsna.org/doi/10.1148/radiol.222176).
 
-Radiology rule-out tools make the same shift easy to count. They clear low-risk studies so a radiologist never reads them. A review on SSRN by Grayson Baird, Michael Bernstein, Maggie Chung, and Elizabeth Krupinski lists what that does to the person reading what is left. Disease is more common in the retained pile, which can push false positives up. Knowing the AI kept a case invites the reader to anchor on that fact. If the "retained" status can show up in a lawsuit, the safe habit is to read defensively. Taking the easier cases off the list can also raise the load and the fatigue.
-https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6926646
+Rule-out tools clear low-risk studies so a radiologist never reads them. Grayson Baird, Michael Bernstein, Maggie Chung, and Elizabeth Krupinski (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6926646) list what that does to the person left with the rest. Disease is more common in the retained pile, which can push false positives up. Knowing the model held a case back can anchor the reader on that fact. If the "retained" label can show up in a lawsuit, the cautious habit is to over-read. Taking the easier studies off the list can also make the remaining work more tiring.
+
 
 A little arithmetic
 
-The prevalence point is where the clinical hunch and the count meet. The numbers below are made up. They show the shape. They are not a measured hospital.
+The counts in this section are made up. They show the shape. They are not a hospital's numbers.
 
-Take 1,000 chest X-rays in a day, and say 100 of them show something real. A rule-out tool confidently clears 600 normal studies. The radiologist now reads 400 instead of 1,000. The department can report a 60% drop in studies read.
+Say a day has 1,000 chest X-rays and 100 of them show something real. A rule-out tool clears 600 normals it is sure about. The radiologist reads 400. A workload report can say studies fell by 60%.
 
-Look inside the 400. All 100 abnormal studies are still there, so disease went from 1 in 10 images to 1 in 4. The 300 normals that remain are the ones the tool was not confident about. They are the normals that look most like disease. If her specificity on those harder normals slips from 90% to 75%, she ends up with about 75 false positives on them. The old mix would have predicted 30.
-
-Counted in studies, the day shrank by 60%. Counted in real findings that need a full read, it shrank by zero. Every normal still on the list is a borderline one.
+All 100 abnormal studies are still in those 400, so disease went from 1 in 10 images to 1 in 4. The 300 normals left are the ones the tool would not clear, the normals that look most like disease. If her specificity on those 300 slips from 90% to 75%, false positives in that group go from about 30 to about 75. The 30 is 10% of those 300 films, not the false-positive count for the whole old day.
 
 [UPLOAD IMAGE: healthcare/article/01-the-pile-aligned.jpg]
 
-Made-up numbers, and the cards are not to scale. The tool removes a large share of easy normals. The real findings stay, and the normals left behind are the ambiguous ones.
+Made-up numbers. The squares are a sketch, not one square per study. The pile on the right is smaller. The abnormal studies stay. The dashed cards are the borderline normals the tool did not clear.
 
-Anyone who has run a full clinic knows those easy cases were also the pause: a normal knee film, a routine refill, a well-child visit. They sat between the hard ones. Take them away and the shift is hard from the first patient to the last.
+Those ordinary cases were also the pause in a clinic day: a normal knee film, a routine refill, a well-child visit between the hard ones. Without that pause, the shift stays difficult from the first patient to the last. In a queue, the number of items can fall while the work inside each item rises, which leaves less spare time when the afternoon goes badly.
 
-People who study queues will recognize the shape. The count of items drops while the work inside each item goes up, and there is less spare time when the afternoon goes badly.
+Saved minutes do not reliably come back as that spare time. In a JAMA study of 8,581 clinicians (https://jamanetwork.com/journals/jama/fullarticle/2847319), adopting an AI scribe was associated with 16 fewer minutes of documentation time and 13.4 fewer minutes of total EHR time per 8 scheduled patient hours, plus about half an extra visit per week. After-hours EHR time did not change significantly.
 
-The minutes a tool saves do not reliably come back as that spare time. In a JAMA study of 8,581 clinicians, adopting an AI scribe was associated with 16 fewer minutes of documentation time and 13.4 fewer minutes of total EHR time per 8 scheduled patient hours, plus about half an extra visit per week. After-hours EHR time did not change significantly.
-https://jamanetwork.com/journals/jama/fullarticle/2847319
+At Columbia, researchers looked at nearly a million patient portal replies from 1,542 clinicians (https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856029) after an AI draft tool arrived. When a clinician used the draft, turnaround fell by about 29.5%. Overall turnaround after adoption rose 8.6%. A. Jay Holmgren (https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856034), commenting on that study, notes the drafts were used on only about 5% of messages. He compares it to factories that swapped steam engines for electric dynamos and saw little gain for decades, until the work itself was redesigned around the new machine.
 
-At Columbia, researchers looked at nearly a million patient portal replies from 1,542 clinicians after an AI draft tool arrived. When a clinician used the draft, turnaround fell by about 29.5%. Overall turnaround after adoption rose 8.6%.
-https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856029
-
-In his commentary on that study, A. Jay Holmgren of UCSF notes the drafts were used on only about 5% of messages. He compares the result to factories that swapped steam engines for electric dynamos and saw little gain for decades, until they redesigned the work around the new machine.
-https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856034
 
 The chart they decide from
 
-Go back to the new patient, the one the hospitalist met through an overnight summary.
+Go back to the patient she met through the overnight summary.
 
-AI now writes into the medical record as well as reading from it. Scribes draft notes. Tools summarize admissions. Other tools read those summaries to draft discharge paperwork, and at the next visit some of that gets summarized again. In 2024, Liam McCoy, Arjun Manrai, and Adam Rodman warned in the New England Journal of Medicine that inserting LLM-generated text directly into the record "risks diminishing the quality, efficiency, and humanity of health care."
-https://www.nejm.org/doi/10.1056/NEJMp2405999
+Scribes draft notes. Tools summarize admissions. Other tools read those summaries when they draft discharge paperwork, and a later visit may summarize that paperwork again. In 2024, Liam McCoy, Arjun Manrai, and Adam Rodman warned in the New England Journal of Medicine (https://www.nejm.org/doi/10.1056/NEJMp2405999) that inserting LLM-generated text directly into the record "risks diminishing the quality, efficiency, and humanity of health care."
 
-A paper at this year's ML4H workshop tested what happens when one model reads a chart that another model helped write. The authors took 300 admissions from MIMIC-III, a public ICU dataset from before LLM documentation, and planted two kinds of AI artifacts. One was bloat: AI summaries piling up in the record. The other was a diagnostic overcall, an unconfirmed differential written into a note. Then seven reader models from four families wrote the hospital course.
-https://arxiv.org/html/2611.10601
+A paper at the ML4H workshop tested what happens when one model reads a chart that another model helped write (https://arxiv.org/html/2611.10601). The authors took 300 admissions from MIMIC-III, a public ICU dataset from before LLM documentation, and planted two kinds of text. One was bloat, meaning AI summaries piling up in the record. The other was a diagnostic overcall, an unconfirmed differential written into a note. Seven reader models from four families then wrote the hospital course.
 
-AI-written summaries made the downstream hospital course modestly but consistently worse than copy-forward or templated text of the same length. The planted overcalls showed up again in the downstream summaries at rates that varied by model. Standard quality metrics did not catch them. In a small check of genuine overcalls, 7 of 14 carried forward, and reviewers rated 5 of those 7 likely to prompt an unnecessary workup or a change in management.
+AI-written summaries made that hospital course modestly but consistently worse than copy-forward or templated text of the same length. The planted overcalls showed up again in the downstream summaries, at rates that varied by model. Standard quality metrics did not catch them. In a small check of genuine overcalls, 7 of 14 carried forward, and reviewers rated 5 of those 7 likely to prompt an unnecessary workup or a change in management.
 
-They almost never became confirmed diagnoses. At most 0.6% of pairs did. They traveled as "possible." Nobody writes "the patient has X." The record keeps saying "possible X," inside a summary of a summary, until it reads like something a clinician once took seriously.
+At most 0.6% of pairs became a confirmed diagnosis. The hedge traveled as "possible." A later summary can keep saying "possible X" until it reads like something a clinician once took seriously.
 
-The authors mark the limits, and the limits matter. The AI content was synthetic. The records come from before AI documentation existed. The overcall targets were built from ICD codes. This is a controlled demonstration. It does not measure what hospitals are doing today.
+The authors state the limits in the paper. The added text was synthetic, the records predate AI documentation, and the overcall targets were built from ICD codes. This is a controlled demonstration. It does not measure charts in hospitals now.
 
 [UPLOAD IMAGE: healthcare/article/02-chart-layers-aligned.jpg]
 
-Each machine-written layer summarizes the one above it. A hedged "possible" can ride through every layer, and the last layer can become training data for the next model. Standard text-quality scores did not flag the planted overcalls in the study above.
+The top note is the source. Each teal card is a machine summary of the card above it, and the word "possible" is carried down rather than resolved. The last layer can become training data for the next model.
 
-There is a second loop. Those records become training data for the next clinical models. A viewpoint in JMIR Medical Informatics borrows from the computer science work on model collapse and calls the result "Clinical Model Autophagy": diagnostic integrity gets worse when clinical models learn from AI-generated data.
-https://medinform.jmir.org/2026/1/e94813
+Those records also become training data. A viewpoint in JMIR Medical Informatics (https://medinform.jmir.org/2026/1/e94813) borrows the computer-science term model collapse and calls the clinical version "Clinical Model Autophagy": diagnostic integrity gets worse when clinical models learn from AI-generated data. "Tracing the Pen," in npj Digital Medicine (https://www.nature.com/articles/s41746-026-02508-6), argues that the record needs a trace for AI-generated content, because human text and machine text are already mixing in the EHR.
 
-A perspective in npj Digital Medicine, "Tracing the Pen," argues that the record needs a way to trace AI-generated content, because human text and machine text are already mixing in the EHR.
-https://www.nature.com/articles/s41746-026-02508-6
+The signature on the note is still the clinician's. In an August report, WTW's risk team (https://www.wtwco.com/en-us/insights/2026/08/behind-the-notes-decoding-liability-in-ai-generated-documentation) wrote that under current legal expectations she remains fully responsible for the content, no matter how it was generated. Their finding is that AI scribes move documentation risk into new forms, and the person who signs still owns the note.
 
-Where the two meet
 
-The clinician sees fewer cases. Each one is harder, more ambiguous, and missing the path she would have walked herself. Joseph's point was that the leftover decision arrives with that path stripped out. The context she does get is more often machine-written: longer, smoother, and harder to trace back to the person who observed it. When she opens the chart to rebuild the reasoning, she may be reading a "possible" that nobody confirmed.
+What to count
 
-If a wrong hedge in that summary steers her, the mammography numbers are the caution. When the planted suggestion was wrong, the most experienced readers were correct 45.5% of the time.
+Put the leftover cases next to the cleared ones. Count studies auto-cleared, or drafts generated, and beside that the mix of what remained: how common disease is in the retained pile, how often the human disagrees with the model, and how the hard cases sit across a shift. Score the reader on the studies she actually sees. A score on all 1,000 says little about the 400.
 
-The signature is still hers. In an August report, WTW's risk team wrote that under current legal expectations, the clinician who signs the note remains fully responsible for its content, no matter how it was generated. Their finding is that AI scribes move documentation risk into new forms. The person who signs still owns the note.
-https://www.wtwco.com/en-us/insights/2026/08/behind-the-notes-decoding-liability-in-ai-generated-documentation
+If a model wrote a sentence, the record should say so, and that mark has to survive copy-forward and the next summary. A "possible" diagnosis needs its own field, with a status, an author, and a date, so a later summary has to show it as still open. Before the next model trains on the chart, label or hold out the AI-authored text, the same way you hold contaminated rows out of a test set.
 
-What I would count
+I do not know how large either change is in a real hospital. The scribe and inbox studies measure time, not how hard the remaining work is. The chart paper is a lab experiment. Both changes are already in use. I have not seen the leftover cases and the machine-written lines counted on the same shift.
 
-A lot of this is a data engineering problem. Those can be measured.
-
-I would put what the tool hands back next to what it takes away. A count of studies auto-cleared, or drafts generated, should sit beside the mix of what remained: how common disease is in the retained pile, how often the human disagrees with the AI, and how the hard cases are spread across a shift. I would also score the reader on the studies she actually sees. Accuracy across all 1,000 says little about accuracy on the 400 borderline ones.
-
-I would tag who wrote each sentence. If a model wrote a line, the record should say so, and the tag should survive copy-forward and the next summary. That is the Tracing the Pen argument. Most of the work is plumbing.
-
-I would give uncertainty its own field. A "possible" diagnosis buried in a paragraph is easy to copy and hard to close. A structured differential with a status, an author, and a date can be confirmed or retired. A summary tool can be required to show it as still open, instead of folding it into prose.
-
-And I would label or filter AI-authored text before the next model trains on the chart, the same way you hold contaminated rows out of a test set. Otherwise next year's model learns from this year's summaries.
-
-None of that is a new model. It is the bookkeeping that gets skipped when the savings slide is about minutes.
-
-I do not know how large either effect is in a real hospital yet. The scribe and inbox studies use real-world data, and they measure time, not how hard the remaining work feels. The chart paper is a lab experiment, not a field study. Both changes are already in use. I have not seen them counted in the same shift: what the tool removed, what it handed back, and whether a machine-written line still says who observed it.
 
 # PASTE END
 
@@ -111,8 +84,7 @@ I do not know how large either effect is in a real hospital yet. The scribe and 
 
 1. New post. Title in the title field, subtitle in the subtitle field.
 2. Copy everything between PASTE START and PASTE END, starting at the first body paragraph.
-3. Where you see `[UPLOAD COVER: …]` or `[UPLOAD IMAGE: …]`, delete that marker and insert the matching file from `healthcare/article/`. The sentence under the marker is the caption.
-4. Turn these lines into Substack headings: "What the tool hands back", "A little arithmetic", "The chart they decide from", "Where the two meet", "What I would count".
-5. Turn bare URLs into link chips on the sentence they follow.
-6. Preview on phone and desktop.
-7. Cover image: `healthcare/article/00-cover-easy-cases.jpg`.
+3. Where you see `[UPLOAD COVER: …]` or `[UPLOAD IMAGE: …]`, delete that marker and insert the matching file from `healthcare/article/`. The following line is the caption.
+4. Turn these lines into Substack headings: "What the tool hands back", "A little arithmetic", "The chart they decide from", "What to count".
+5. Turn parenthetical URLs into link chips, and set the Joseph and NEJM lines as quotes.
+6. Cover image: `healthcare/article/00-cover-easy-cases.jpg`.
