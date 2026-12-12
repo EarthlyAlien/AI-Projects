@@ -25,7 +25,7 @@ Guardrails sit on the live request path to stop bad replies and unauthorized too
 | `08-threat-loop-aligned.jpg` | AI threat-model feedback loop |
 | `06-both-aligned.jpg` | Threat model + guardrails + continuous evals working together |
 
-## The Easy Cases Were the Rest
+## The Easy Cases Were the Break
 
 *AI is taking the simple work off clinicians' plates and writing more of the chart they decide from. Both changes land in the same shift.*
 

@@ -1,4 +1,4 @@
-# Image prompts: The Easy Cases Were the Rest
+# Image prompts: The Easy Cases Were the Break
 
 Tool: `GenerateImage`, aspect ratio 16:9. Shipped files are in `healthcare/article/`.
 
@@ -19,7 +19,7 @@ Image models miscount grids. Ask for a ratio and a shape, and say in the caption
 A thin folder of hard cases in front of a tall stack of machine-written pages.
 
 ```text
-SCENE: A quiet end-of-shift clinician's desk seen from slightly above in simple flat shapes. In front, one thin navy folder with a single coral paper clip, representing a few hard cases. Behind it, a tall leaning stack of identical teal-tinted paper summaries that keeps going up toward the top edge, representing AI-written pages. A small desk lamp and a coffee cup in navy line art for warmth. Large empty paper space on the left half. On the left, set this exact headline in deep navy bold geometric sans-serif across three left-aligned lines: The Easy / Cases Were / the Rest . No other text.
+SCENE: A quiet end-of-shift clinician's desk seen from slightly above in simple flat shapes. In front, one thin navy folder with a single coral paper clip, representing a few hard cases. Behind it, a tall leaning stack of identical teal-tinted paper summaries that keeps going up toward the top edge, representing AI-written pages. A small desk lamp and a coffee cup in navy line art for warmth. Large empty paper space on the left half. On the left, set this exact headline in deep navy bold geometric sans-serif across three left-aligned lines: The Easy / Cases Were / the Break . No other text.
 ```
 
 ## 01 Base-rate shift: `01-the-pile-aligned.jpg`

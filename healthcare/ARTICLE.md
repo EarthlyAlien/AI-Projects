@@ -1,4 +1,4 @@
-# The Easy Cases Were the Rest
+# The Easy Cases Were the Break
 
 *AI is taking the simple work off clinicians' plates and writing more of the chart they decide from. Both changes land in the same shift.*
 
